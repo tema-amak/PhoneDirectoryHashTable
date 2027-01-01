@@ -26,11 +26,11 @@ This course design project applies hash table algorithms to a practical contact 
 No application server, database, package manager or additional dependencies are required.
 
 1. Download the repository ZIP from GitHub or clone it using Fork.
-2. Open [`Project1/Project1/index.html`](Project1/Project1/index.html) in a local web browser.
-3. Select **Load directory** and choose the sample TXT or CSV file from [`Project1/Project1/res/`](Project1/Project1/res/).
+2. Open [`PhoneDirectory/index.html`](PhoneDirectory/index.html) in a local web browser.
+3. Select **Load directory** and choose the sample TXT or CSV file from [`PhoneDirectory/res/`](PhoneDirectory/res/).
 4. Search for a contact, insert a record or open the hash table inspector.
 
-The solution can also be opened in Microsoft Visual Studio using [`Project1/Project1.slnx`](Project1/Project1.slnx). The static web application runs directly in a browser; Visual Studio is optional for browsing the source.
+For development in Microsoft Visual Studio, open the C++ project file (`.vcxproj`) in the [`PhoneDirectory/`](PhoneDirectory/) folder. The static web application runs directly in a browser; Visual Studio is optional for browsing the source.
 
 ## How It Works
 
@@ -119,16 +119,15 @@ The displayed average search length is calculated from the recent probe counts. 
 
 ```text
 PhoneDirectoryHashTable/
-├── Project1/
-│   ├── Project1.slnx
-│   └── Project1/
-│       ├── index.html
-│       ├── style.css
-│       ├── script.js
-│       ├── hash_table.js
-│       ├── storage.js
-│       └── res/
+├── PhoneDirectory/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── hash_table.js
+│   ├── storage.js
+│   └── res/
 ├── screenshots/
+├── .gitignore
 └── README.md
 ```
 
